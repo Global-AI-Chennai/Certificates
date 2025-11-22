@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Certificate Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- If Lombardic ever exists on Google Fonts, you could load it here instead of local file -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Download Your Certificate</h1>
+    <form id="cert-form">
+      <label for="name">Enter your name</label>
+      <input type="text" id="name" name="name" required placeholder="Your full name" />
+      <button type="submit">Download Certificate</button>
+    </form>
+    <!-- Canvas is hidden; it's only used to render the PNG -->
+    <canvas id="cert-canvas" style="display:none;"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
